@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram DM UI</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .dm-container {
+      width: 360px;
+      height: 520px;
+      background: white;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* Header */
+    .dm-header {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+      font-weight: bold;
+    }
+
+    .profile-pic {
+      width: 35px;
+      height: 35px;
+      background: #ccc;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    /* Chat body */
+    .dm-body {
+      flex: 1;
+      padding: 12px;
+      overflow-y: auto;
+      background: #fafafa;
+    }
+
+    .message {
+      max-width: 70%;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      border-radius: 18px;
+      font-size: 14px;
+    }
+
+    .received {
+      background: #e4e6eb;
+      color: #000;
+    }
+
+    .sent {
+      background: #3797f0;
+      color: white;
+      margin-left: auto;
+    }
+
+    /* Footer */
+    .dm-footer {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      border-top: 1px solid #ddd;
+    }
+
+    .dm-footer input {
+      flex: 1;
+      padding: 8px 12px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    .dm-footer button {
+      margin-left: 8px;
+      padding: 8px 14px;
+      border: none;
+      background: #3797f0;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="dm-container">
+
+    <!-- Header -->
+    <div class="dm-header">
+      <div class="profile-pic"></div>
+      username
+    </div>
+
+    <!-- Messages -->
+    <div class="dm-body">
+      <div class="message received">Hey 👋</div>
+      <div class="message sent">Hi!</div>
+      <div class="message received">How are you?</div>
+      <div class="message sent">I'm good 😊</div>
+    </div>
+
+    <!-- Input -->
+    <div class="dm-footer">
+      <input type="text" placeholder="Message..." />
+      <button>Send</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
